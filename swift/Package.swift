@@ -7,9 +7,9 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/elementary-swift/elementary-ui.git",
-            .upToNextMinor(from: "0.9.1")
+            .upToNextMinor(from: "0.10.0")
         ),
-        .package(url: "https://github.com/swiftwasm/JavaScriptKit.git", from: "0.63.0"),
+        .package(url: "https://github.com/swiftwasm/JavaScriptKit.git", from: "0.65.0"),
     ],
     targets: [
         .executableTarget(

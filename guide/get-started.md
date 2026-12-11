@@ -77,8 +77,8 @@ Create a Swift package with an executable target, and add [ElementaryUI](https:/
 swift package init --type executable --name MyApp
 
 # Add dependencies
-swift package add-dependency https://github.com/swiftwasm/JavaScriptKit --from 0.62.0
-swift package add-dependency https://github.com/elementary-swift/elementary-ui --from 0.9.0
+swift package add-dependency https://github.com/swiftwasm/JavaScriptKit --from 0.65.0
+swift package add-dependency https://github.com/elementary-swift/elementary-ui --from 0.10.0
 swift package add-target-dependency ElementaryUI MyApp --package elementary-ui
 ```
 
@@ -103,8 +103,8 @@ struct MyApp {
     name: "MyApp",
     platforms: [.macOS(.v26)], // [!code ++]
     dependencies: [
-      .package(url: "https://github.com/swiftwasm/JavaScriptKit", from: "0.62.0"),
-      .package(url: "https://github.com/elementary-swift/elementary-ui", from: "0.9.0")
+      .package(url: "https://github.com/swiftwasm/JavaScriptKit", from: "0.65.0"),
+      .package(url: "https://github.com/elementary-swift/elementary-ui", from: "0.10.0")
 ```
 
 :::
