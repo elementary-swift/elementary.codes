@@ -16,7 +16,7 @@ hero:
       link: /guide/introduction
     - theme: alt
       text: ⭐️ GitHub
-      link: http://github.com/elementary-swift/elementary-ui
+      link: https://github.com/elementary-swift/elementary-ui
 
 features:
   - icon: 🌐
