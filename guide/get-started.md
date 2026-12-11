@@ -116,6 +116,24 @@ You can run a simple build to check that the Swift part is set up correctly.
 swift build --swift-sdk swift-6.4.2-RELEASE_wasm
 ```
 
+::: details Stack overflows in debug builds?
+Unoptimized debug builds can use a lot more stack space than release builds. If you run into stack overflows during development, increase the WebAssembly stack size for debug builds in your executable target:
+
+```swift [Package.swift]
+.executableTarget(
+  name: "MyApp",
+  dependencies: [/* ... */],
+  linkerSettings: [ // [!code ++]
+    .unsafeFlags( // [!code ++]
+      ["-Xlinker", "-z", "-Xlinker", "stack-size=8388608"], // [!code ++]
+      .when(configuration: .debug) // [!code ++]
+    ) // [!code ++]
+  ] // [!code ++]
+)
+```
+
+:::
+
 ### Web Setup
 
 In order to run your Swift WebAssembly executable in the browser, you need an HTML page and a bit of JavaScript glue code. As most web projects will also require additional resources and assets (like CSS files, images, ...), this guide recommends [Vite](https://vite.dev/) as the web build tool.
